@@ -7,9 +7,11 @@
 # User uses filters
 <img width="893" alt="image" src="https://github.com/user-attachments/assets/86a30187-d7d6-4798-98a6-5d3179499558" />
 
-# Organisation makes filters - TODO
+# Internal admin adds filters
+<img width="1070" alt="image" src="https://github.com/user-attachments/assets/3234f73a-8255-4dc6-9e29-43a0a1333c91" />
 
-# Organisation edits organisation strucutre - TODO
+# Organisation admin changes rights
+<img width="1084" alt="image" src="https://github.com/user-attachments/assets/8dca7773-fd23-408b-985d-3679c42433ad" />
 
 # System steps
 <img width="956" alt="image" src="https://github.com/user-attachments/assets/8d5b3121-0225-4147-bea0-e438e76d6e11" />
