@@ -1,8 +1,8 @@
-# External user
-<img width="879" alt="image" src="https://github.com/user-attachments/assets/c2b9d153-3d25-4d7b-82d5-9bd1f17a57e3" />
+# Civilian
+<img width="924" alt="image" src="https://github.com/user-attachments/assets/5ce5cf88-8047-408c-80e1-d6f119a6285d" />
 
-# Internal admin user
-<img width="872" alt="image" src="https://github.com/user-attachments/assets/0382e369-2ba0-4487-ab5b-ed9dff788a67" />
+# Capacity manager
+<img width="926" alt="image" src="https://github.com/user-attachments/assets/830d8e35-e7c5-4a7d-849d-5d6df69f1dfe" />
 
-# Main organisation admin user
-<img width="872" alt="image" src="https://github.com/user-attachments/assets/bbd1eee1-1d49-49e4-a742-981a1e274eee" />
+# Super admin
+<img width="926" alt="image" src="https://github.com/user-attachments/assets/e79e9884-a928-48cd-93b9-ea9ca93fc3e8" />
