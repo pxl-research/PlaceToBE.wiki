@@ -28,20 +28,21 @@
       "currency": "<CURRENCY_CODE>",
       "unit": "<UNIT_DESCRIPTION>"
     },
-    "status": "<STATUS_VALUE>" (beschikbaar, volzet, geannuleerd...)
+    "status": "<STATUS_VALUE>",  // (beschikbaar, volzet...)
+    "metadata": {
+      "created_at": "<CREATION_TIMESTAMP>",
+      "updated_at": "<LAST_UPDATE_TIMESTAMP>",
+      "last_modified_by": "<EMAIL_OR_USER_ID>"
+    }
   },
   "attributes": [
     {
       "name": "<ATTRIBUTE_KEY>",
       "display_name": "<VISIBLE_NAME>",
       "value": "<VALUE>",
-      "type": "<TYPE>", (string, number, date, boolean, enum...)
+      "type": "<TYPE>",  //(string, number, enum...)
       "filterable": <TRUE_OR_FALSE>
     }
-  ],
-  "metadata": {
-    "created_at": "<CREATION_TIMESTAMP>",
-    "updated_at": "<LAST_UPDATE_TIMESTAMP>",
-    "last_modified_by": "<EMAIL_OR_USER_ID>"
-  }
+    // meer attributen kunnen toegevoegd worden
+  ]
 }
