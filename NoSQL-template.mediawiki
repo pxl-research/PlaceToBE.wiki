@@ -23,11 +23,7 @@
     "available_from": "<START_DATETIME>",
     "available_until": "<END_DATETIME>",
     "capacity": <NUMBER_OF_SEATS>,
-    "price": {
-      "amount": <NUMERIC_AMOUNT>,
-      "currency": "<CURRENCY_CODE>",
-      "unit": "<UNIT_DESCRIPTION>"
-    },
+    "price": <AMOUNT>,
     "status": "<STATUS_VALUE>",  // (beschikbaar, volzet...)
     "metadata": {
       "created_at": "<CREATION_TIMESTAMP>",
@@ -42,6 +38,9 @@
       "value": "<VALUE>",
       "type": "<TYPE>",  //(string, number, enum...)
       "filterable": <TRUE_OR_FALSE>
+      "min": <MINIMUM_VALUE>,
+      "max": <MAXIMUM_VALUE>,
+      "range" <TRUE/FALSE>
     }
     // meer attributen kunnen toegevoegd worden
   ]
